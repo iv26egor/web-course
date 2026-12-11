@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Войти</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="header-title">Личный кабинет</h1>
+  </header>
+
+  <main class="page">
+    <section class="card" aria-labelledby="form-title">
+      <h2 class="card-title" id="form-title">Вход</h2>
+      <div class="social">
+        <button type="button" class="btn btn-vk">ВКонтакте</button>
+        <button type="button" class="btn btn-tg">Telegram</button>
+      </div>
+      <form class="form" id="login-form" novalidate>
+        <label class="form-label" for="login">Логин</label>
+        <input class="form-input" type="text" id="login" name="login"
+               placeholder="Введите логин" autocomplete="username"
+               aria-describedby="login-error">
+        <span class="form-error" id="login-error" aria-live="polite"></span>
+
+        <label class="form-label" for="password">Пароль</label>
+        <input class="form-input" type="password" id="password" name="password"
+               placeholder="Введите пароль" autocomplete="current-password"
+               aria-describedby="password-error">
+        <span class="form-error" id="password-error" aria-live="polite"></span>
+
+        <label class="form-checkbox">
+          <input type="checkbox" id="save-session" name="save-session">
+          <span>Сохранить сессию</span>
+        </label>
+        <button type="submit" class="btn btn-primary" id="submit-btn">Войти</button>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-text">Пермь, 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
